@@ -2,58 +2,56 @@
 
 ### End-to-End E-commerce Data Engineering Project
 
-An end-to-end ELT pipeline built using Snowflake, Airbyte, dbt, Apache Airflow, Python, Docker, and Power BI to transform raw Olist e-commerce data into structured, analytics-ready datasets.
+An end-to-end ELT pipeline built using Snowflake, Airbyte, dbt, Python, Docker, and Power BI to transform raw Olist e-commerce data into structured, analytics-ready datasets.
 
 ## Project Overview
 
-This project demonstrates a modern data engineering workflow, from data ingestion and cloud warehousing to data transformation, orchestration, and business intelligence.
+This project focuses on building an end-to-end data engineering workflow, covering data ingestion, cloud data warehousing, data transformation, and business intelligence.
+
+The pipeline extracts data from MySQL, loads it into Snowflake using Airbyte, transforms the raw data using dbt, and connects the final datasets to Power BI for reporting and analysis.
 
 ## Architecture
 
 ```text
 MySQL → Airbyte → Snowflake → dbt → Power BI
-                         ↑
-                  Apache Airflow
-                  (Orchestration)
 ```
 
 ## Technology Stack
 
-- MySQL: Source database
-- Airbyte: Data ingestion and incremental loading
-- Snowflake: Cloud data warehouse
-- dbt Core: SQL transformations and data quality testing
-- Apache Airflow: Workflow orchestration
-- Python: API integration and automation
-- Docker: Containerisation
-- Power BI: Data visualisation and reporting
+- **MySQL:** Source database
+- **Airbyte:** Data ingestion and incremental loading
+- **Snowflake:** Cloud data warehouse
+- **dbt Core:** SQL transformations and data quality testing
+- **Python:** API integration and automation
+- **Docker:** Containerisation
+- **Power BI:** Data visualisation and reporting
 
 ## Key Features
 
 - Integrated MySQL with Snowflake using Airbyte across 9 incremental source streams.
-- Developed 20 dbt models across staging, intermediate, and marts layers.
+- Developed dbt models across staging, intermediate, and marts layers.
 - Built fact and dimension models for orders, order items, customers, products, sellers, dates, and reviews.
 - Implemented dbt data quality tests to validate data reliability.
-- Developed Airflow DAGs with Python-based Airbyte API integration to trigger and monitor data synchronisation.
+- Used dbt to organise transformations into separate layers and create analytics-ready datasets.
 - Connected Snowflake analytical models to Power BI for interactive business reporting.
 
 ## Data Warehouse Models
 
 The project consists of 20 dbt models across three transformation layers:
 
-1. Staging Layer
+1. **Staging Layer**
    - 8 models
    - Materialisation: Views
 
-2. Intermediate Layer
+2. **Intermediate Layer**
    - 5 models
    - Materialisation: Views
 
-3. Marts Layer
+3. **Marts Layer**
    - 7 models
    - Materialisation: Tables and Views
 
-Total Models: 20
+**Total Models: 20**
 
 ## Business Insights
 
@@ -67,17 +65,17 @@ The transformed data supports analysis of:
 
 ## Future Enhancements
 
-- Scheduled pipeline execution.
-- Automated failure alerts and monitoring.
+- Automated pipeline execution and monitoring.
+- Automated failure alerts.
 - CI/CD integration for dbt.
 - Enhanced data quality monitoring.
 
 ## Skills Demonstrated
 
-Data Engineering · ELT Pipelines · Snowflake · SQL · dbt · Airbyte · Apache Airflow · Python · Docker · Power BI
+Data Engineering · ELT Pipelines · Snowflake · SQL · dbt · Airbyte · Python · Docker · Power BI
 
 ---
 
-Project Domain: E-commerce Analytics
+**Project Domain:** E-commerce Analytics
 
-Dataset: Brazilian Olist E-commerce Dataset
+**Dataset:** Brazilian Olist E-commerce Dataset
