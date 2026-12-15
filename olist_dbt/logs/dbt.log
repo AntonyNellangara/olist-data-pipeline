@@ -1,0 +1,89 @@
+[0m04:17:03.963878 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017B62CD1E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017B60839090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017B65653890>]}
+
+
+============================== 04:17:03.968956 | c09942b3-7315-464c-aaff-d4ea18ff45dc ==============================
+[0m04:17:03.968956 [info ] [MainThread]: Running with dbt=1.12.6
+[0m04:17:03.969629 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\anton\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init olist_transformations', 'log_path': 'logs'}
+[0m04:17:03.996535 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\anton\.dbt
+[0m04:17:03.999155 [debug] [MainThread]: Starter project path: C:\Users\anton\Git\olist_dbt\.venv\Lib\site-packages\dbt\include\starter_project
+[0m04:17:04.023055 [info ] [MainThread]: Setting up your profile.
+[0m04:29:31.441233 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m04:29:31.441751 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m04:29:31.442115 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m04:32:17.439241 [info ] [MainThread]: Profile olist_transformations written to C:\Users\anton\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m04:32:17.442252 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m04:32:17.442883 [info ] [MainThread]: dbt version: 1.12.6
+[0m04:32:17.443297 [info ] [MainThread]: python version: 3.14.7
+[0m04:32:17.443691 [info ] [MainThread]: python path: C:\Users\anton\Git\olist_dbt\.venv\Scripts\python.exe
+[0m04:32:17.444153 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m04:32:17.513756 [info ] [MainThread]: Using profiles dir at C:\Users\anton\.dbt
+[0m04:32:17.514311 [info ] [MainThread]: Using profiles.yml file at C:\Users\anton\.dbt\profiles.yml
+[0m04:32:17.514728 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\anton\Git\olist_dbt\olist_transformations\dbt_project.yml
+[0m04:32:17.516177 [info ] [MainThread]: adapter type: snowflake
+[0m04:32:17.516518 [info ] [MainThread]: adapter version: 1.12.4
+[0m04:32:17.623054 [info ] [MainThread]: Configuration:
+[0m04:32:17.623617 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m04:32:17.624075 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m04:32:17.624481 [info ] [MainThread]: Required dependencies:
+[0m04:32:17.624948 [debug] [MainThread]: Executing "git --help"
+[0m04:32:17.678857 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m04:32:17.679382 [debug] [MainThread]: STDERR: "b''"
+[0m04:32:17.679796 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m04:32:17.680213 [info ] [MainThread]: Connection:
+[0m04:32:17.680645 [info ] [MainThread]:   account: OAKAUBP-RN17534
+[0m04:32:17.681008 [info ] [MainThread]:   user: ANTONYROYNELLANGARA
+[0m04:32:17.681312 [info ] [MainThread]:   database: OLIST_DBT_DB
+[0m04:32:17.681608 [info ] [MainThread]:   warehouse: DATA_ENGINEER_WH
+[0m04:32:17.681895 [info ] [MainThread]:   role: DATA_ENGINEER
+[0m04:32:17.682183 [info ] [MainThread]:   schema: STAGING
+[0m04:32:17.682470 [info ] [MainThread]:   authenticator: None
+[0m04:32:17.682758 [info ] [MainThread]:   oauth_client_id: None
+[0m04:32:17.683116 [info ] [MainThread]:   query_tag: None
+[0m04:32:17.683492 [info ] [MainThread]:   client_session_keep_alive: False
+[0m04:32:17.683797 [info ] [MainThread]:   host: None
+[0m04:32:17.684104 [info ] [MainThread]:   port: None
+[0m04:32:17.684391 [info ] [MainThread]:   proxy_host: None
+[0m04:32:17.684674 [info ] [MainThread]:   proxy_port: None
+[0m04:32:17.685024 [info ] [MainThread]:   protocol: None
+[0m04:32:17.685401 [info ] [MainThread]:   connect_retries: 1
+[0m04:32:17.685699 [info ] [MainThread]:   connect_timeout: None
+[0m04:32:17.685996 [info ] [MainThread]:   retry_on_database_errors: False
+[0m04:32:17.686357 [info ] [MainThread]:   retry_all: False
+[0m04:32:17.686781 [info ] [MainThread]:   insecure_mode: False
+[0m04:32:17.687159 [info ] [MainThread]:   reuse_connections: True
+[0m04:32:17.687502 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m04:32:17.687916 [info ] [MainThread]:   workload_identity_provider: None
+[0m04:32:17.688432 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m04:32:17.688896 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m04:32:17.689606 [info ] [MainThread]: Registered adapter: snowflake=1.12.4
+[0m04:32:18.054346 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m04:32:18.057034 [debug] [MainThread]: Using snowflake connection "debug"
+[0m04:32:18.057339 [debug] [MainThread]: On debug: select 1 as id
+[0m04:32:18.057607 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m04:32:19.028809 [debug] [MainThread]: SQL status: SUCCESS 1 in 0.971 seconds
+[0m04:32:19.029728 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m04:32:19.030248 [info ] [MainThread]: [32mAll checks passed![0m
+[0m04:32:19.030854 [info ] [MainThread]: Your new dbt project "olist_transformations" was created!
+Initialized new project in C:\Users\anton\Git\olist_dbt\olist_transformations\olist_transformations
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m04:32:19.032527 [debug] [MainThread]: Command `dbt init` succeeded at 04:32:19.032354 after 915.25 seconds
+[0m04:32:19.032852 [debug] [MainThread]: Connection 'debug' was left open.
+[0m04:32:19.033141 [debug] [MainThread]: On debug: Close
+[0m04:32:19.242354 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017B6548B360>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017B67579B50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017B674DF570>]}
+[0m04:32:19.242864 [debug] [MainThread]: Flushing usage events
+[0m04:32:20.405194 [debug] [MainThread]: An error was encountered while trying to flush usage events

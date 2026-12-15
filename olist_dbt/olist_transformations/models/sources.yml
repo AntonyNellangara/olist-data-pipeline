@@ -1,0 +1,18 @@
+
+version: 2
+
+sources:
+  - name: mysql_ingestion
+    description: Raw tables ingested from MySQL into Snowflake.
+    database: OLIST_INGESTION_DB
+    schema: MYSQL_INGESTION
+    tables:
+      - name: OLIST_CUSTOMERS
+      - name: OLIST_GEOLOCATION
+      - name: OLIST_ORDER_ITEMS
+      - name: OLIST_ORDER_PAYMENTS
+      - name: OLIST_ORDER_REVIEWS
+      - name: OLIST_ORDERS
+      - name: OLIST_PRODUCTS
+      - name: OLIST_SELLERS
+      - name: OLIST_PRODUCT_CATEGORY_NAME_TRANSLATION
